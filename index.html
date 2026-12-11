@@ -6,30 +6,31 @@
 <title>Victory Raw Products</title>
 <meta name="claude:search" content="Victory Raw Products, a demo e-commerce store for natural fruit and vegetable powders: papaya, lemon, ABC juice, moringa, ginger, onion, amla and beetroot. It has a home page with an auto-playing product banner, a shop page with filters, separate product detail, cart, checkout and order confirmation pages. Bright leaf green, tomato red and sunny yellow, like Indian health-food packaging.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Kaushan+Script&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: cheerful Indian health-food packaging, sunny and confident, tidy like a real D2C store.
    IDEA: the client's poster series turned into a shop; every product owns a colour field and a wooden bowl.
    PICTURE: home banner with a big bowl of powder and its fresh source fruit, cycling product by product.
-   COLOUR and TYPE: leaf green #157a2c / deep #0c4a1a, tomato red #d4231b, sun yellow #ffd23a; Lilita One + Kaushan Script + Nunito.
+   COLOUR and TYPE: leaf green #157a2c / deep #0c4a1a, tomato red #d4231b, sun yellow #ffd23a; Plus Jakarta Sans throughout.
    LAYOUT: hash-routed pages (home, shop, product, cart, checkout, order, about, contact) under one header and footer. */
 :root{color-scheme:light dark;--bg:light-dark(#fbfdf6,#0d1f10);--card:light-dark(#ffffff,#13291a);--ink:light-dark(#163a1d,#eaf7e4);--soft:light-dark(#56705a,#a9c4a8);--line:light-dark(#e1ecd9,#26442c);--g:#157a2c;--gd:#0c4a1a;--r:#d4231b;--y:#ffd23a;--field:light-dark(#f1f8e8,#18321e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:.2px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:inherit;font-weight:700;line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.02em}
 a{color:inherit}
-.script{font-family:"Kaushan Script",cursive}
+.script{font-weight:500}
 button{font:inherit;cursor:pointer;color:inherit}
 :focus-visible{outline:3px solid var(--y);outline-offset:2px}
 .wrap{max-width:1400px;margin:0 auto;padding-inline:clamp(16px,3vw,36px)}
 .band{padding-block:clamp(40px,6vw,80px);position:relative}
 .band:nth-of-type(even):not(.proc){background:linear-gradient(rgba(251,255,242,.93),rgba(251,255,242,.95)),url(img/bowl-amla.webp) center/cover fixed no-repeat}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:12px 24px;min-height:46px;font-weight:800;background:var(--r);color:#fff;text-decoration:none;box-shadow:0 4px 0 #8f130e;white-space:nowrap}
-.btn:active{transform:translateY(2px);box-shadow:0 2px 0 #8f130e}
-.btn.g{background:var(--g);box-shadow:0 4px 0 var(--gd)}
-.btn.y{background:var(--y);color:var(--gd);box-shadow:0 4px 0 #c79c06}
-.btn.o{background:transparent;color:var(--g);box-shadow:inset 0 0 0 2px var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid transparent;border-radius:12px;padding:12px 22px;min-height:48px;font-weight:700;font-size:15px;background:var(--g);color:#fff;text-decoration:none;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
+.btn:hover{background:#106323}
+.btn:active{transform:translateY(1px)}
+.btn.g{background:var(--gd)}.btn.g:hover{background:#083a14}
+.btn.y{background:var(--y);color:#163a1d}.btn.y:hover{background:#f5c518}
+.btn.o{background:transparent;color:var(--g);border-color:currentColor}.btn.o:hover{background:var(--field)}
 .btn[disabled]{opacity:.5;cursor:not-allowed}
 input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:12px;padding:10px 12px;min-height:46px;width:100%}
 .sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
@@ -49,7 +50,7 @@ input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
 .hdr .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
 .logo .mk{width:42px;height:42px;border-radius:50%;background:var(--g);display:grid;place-items:center}
-.logo b{font-family:"Lilita One";font-weight:400;font-size:24px;line-height:1;color:var(--r);display:block}
+.logo b{font-weight:800;font-size:22px;line-height:1;color:var(--gd);display:block;letter-spacing:-.02em}
 .logo small{display:block;font-weight:800;font-size:11px;color:var(--g);letter-spacing:.3px}
 .mnav{display:flex;gap:4px}
 .mnav a{text-decoration:none;font-weight:800;padding:10px 12px;border-radius:999px}
@@ -64,7 +65,7 @@ input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
 .subnav{display:none}
 @media(max-width:900px){.mnav,.srch{display:none}.cartlink{margin-left:auto}.subnav{display:flex;gap:6px;overflow-x:auto;padding:0 max(4vw,16px) 10px}.subnav a{flex:none;text-decoration:none;font-weight:800;font-size:14px;padding:8px 14px;border-radius:999px;background:var(--field)}.subnav a.on{background:var(--g);color:#fff}}
 </style>
-<div class="ann">Free delivery on orders above <b>₹499</b> · Use code <b>VICTORY10</b> for 10% off your first order</div>
+<div class="ann"><span class="lg">Free delivery on orders above <b>₹499</b> · Use code <b>VICTORY10</b> for 10% off your first order</span><span class="sm">Free delivery over <b>₹499</b> · <b>VICTORY10</b> = 10% off</span></div>
 <header class="hdr">
   <div class="wrap">
     <a class="logo" href="#home" aria-label="Victory Raw Products home"><span class="mk"><svg width="26" height="26" viewBox="0 0 30 30" aria-hidden="true"><path d="M5 25C5 12 14 4 27 3c0 13-8 22-22 22z" fill="#ffd23a"/><path d="M5 25L19 11" stroke="#157a2c" stroke-width="2.5" stroke-linecap="round"/></svg></span><span><b>Victory</b><small>RAW PRODUCTS</small></span></a>
@@ -77,39 +78,42 @@ input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:va
 
 <style>
 /* hero */
-.hero{position:relative;transition:background .6s;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:url(img/fruit-abc.png) left -40px bottom -20px/340px no-repeat,url(img/abc.webp) right -40px top -20px/380px no-repeat;opacity:.12;pointer-events:none}
-.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:20px;min-height:min(600px,calc(100vh - 150px));padding-block:28px 56px}
-.hero .wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:40px;display:block}
-.htxt{color:#163a1d}
-.chip{display:inline-block;background:var(--g);color:#fff;border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px}
-.htxt h1{font-size:clamp(46px,7vw,90px);color:var(--r);margin:14px 0 2px;text-shadow:3px 3px 0 #fff}
-.htxt h1 span{display:block;color:var(--gd);font-size:.55em;text-shadow:none}
-.htxt .script{font-size:clamp(20px,2.4vw,28px);color:var(--gd);margin:8px 0 22px}
+.hero{padding-top:20px}
+.hpanel{position:relative;border-radius:28px;overflow:hidden;transition:background-color .7s;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px;padding:clamp(28px,4vw,56px);min-height:min(560px,calc(100vh - 170px))}
+.hpanel::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 72% 42%,rgba(255,255,255,.75),transparent 55%);pointer-events:none}
+.htxt{position:relative;color:#163a1d}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.75);border-radius:999px;padding:6px 14px 6px 8px;font-weight:600;font-size:13px}
+.eyebrow i{width:20px;height:20px;border-radius:50%;background:var(--g);display:grid;place-items:center}
+.htxt h1{font-size:clamp(36px,4.6vw,60px);font-weight:800;letter-spacing:-.035em;line-height:1.05;margin:18px 0 14px;max-width:13ch}
+.htxt>p{font-size:17px;color:#3e5a42;max-width:42ch;margin:0 0 26px}
 .hcta{display:flex;gap:12px;flex-wrap:wrap}
-.hctl{display:flex;align-items:center;gap:10px;margin-top:28px}
-.hctl button.ar{width:44px;height:44px;border-radius:50%;border:2px solid var(--gd);background:#fff;color:var(--gd);font-weight:800}
-.hdots{display:flex;gap:8px;flex-wrap:wrap}
-.hdots button{width:12px;height:12px;border-radius:50%;border:2px solid var(--gd);background:transparent;padding:0}
-.hdots button.on{background:var(--gd);width:28px;border-radius:999px}
-.hart{position:relative;height:min(470px,60vh)}
-.hart::before{content:"";position:absolute;inset:6% 6%;border-radius:50%;background:rgba(255,255,255,.6)}
+.hcta .btn.o{color:#163a1d;background:rgba(255,255,255,.6)}
+.htrust{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px;padding-top:20px;border-top:1px solid rgba(22,58,29,.12);font-size:14px;font-weight:600;color:#3e5a42}
+.htrust span{display:flex;align-items:center;gap:6px}
+.hshow{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:14px;height:100%;min-height:400px}
+.hart{position:relative;min-height:300px}
 .layer{position:absolute;inset:0}
-.layer .fr{position:absolute;right:0;top:2%;width:50%;height:62%}
-.layer .bw{position:absolute;left:4%;bottom:0;width:78%;height:72%}
-.layer svg,.layer img{width:100%;height:100%;display:block;object-fit:contain}
-.layer.solo .bw{left:8%;width:86%;height:86%}
-img.cut{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:multiply}
+.layer .fr{position:absolute;right:0;top:0;width:48%;height:58%}
+.layer .bw{position:absolute;left:0;bottom:0;width:80%;height:78%}
+.layer svg,.layer img{width:100%;height:100%;display:block;object-fit:contain;mix-blend-mode:multiply}
+.layer.solo .bw{left:6%;width:88%;height:92%}
 .layer.in .fr{animation:frIn .8s cubic-bezier(.2,.8,.2,1) both}
 .layer.in .bw{animation:bwIn .7s cubic-bezier(.2,.8,.2,1) both}
 .layer.out{animation:fade .45s both}
-.bw svg{animation:bob 4s ease-in-out infinite}
-@keyframes frIn{from{transform:translateX(50%) rotate(24deg);opacity:0}}
-@keyframes bwIn{from{transform:translateY(30px) scale(.94);opacity:0}}
-@keyframes fade{to{opacity:0;transform:translateY(-10px)}}
-@keyframes bob{50%{transform:translateY(-8px) rotate(-1deg)}}
-.htxt .t{transition:opacity .3s}
-@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;min-height:0;padding-block:20px 50px}.hart{height:300px;order:-1}.hctl{margin-top:18px}}
+@keyframes frIn{from{transform:translateX(30%) rotate(14deg);opacity:0}}
+@keyframes bwIn{from{transform:translateY(20px) scale(.96);opacity:0}}
+@keyframes fade{to{opacity:0}}
+.hcard{position:absolute;left:0;bottom:8%;background:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 12px 30px rgba(22,58,29,.14);display:flex;align-items:center;gap:14px;text-decoration:none;color:#163a1d;z-index:2;transition:opacity .3s;max-width:calc(100% - 20px)}
+.hcard b{display:block;font-size:15px}
+.hcard small{color:#5d745f;font-size:13px}
+.hcard em{font-style:normal;font-weight:800;font-size:17px;white-space:nowrap}
+.hcard .go{width:34px;height:34px;border-radius:50%;background:var(--g);display:grid;place-items:center;flex:none}
+.hpick{position:relative;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.hpick button{width:48px;height:48px;border-radius:50%;border:2px solid transparent;background:rgba(255,255,255,.7);padding:4px;transition:border-color .2s,transform .2s}
+.hpick button img,.hpick button svg{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:multiply}
+.hpick button.on{border-color:var(--g);background:#fff;transform:scale(1.08)}
+.hpick button:hover{background:#fff}
+img.cut{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:multiply}
 </style>
 
 <main id="app" tabindex="-1"></main>
@@ -126,13 +130,13 @@ img.cut{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:m
 .card h3 a{text-decoration:none}
 .card p{margin:0 0 12px;color:var(--soft);font-size:15px;flex:1}
 .prow{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.price{font-family:"Lilita One";font-size:24px;color:var(--r);white-space:nowrap}
-.price small{font-family:Nunito;font-weight:700;font-size:13px;color:var(--soft)}
+.price{font-weight:800;font-size:22px;color:var(--ink);white-space:nowrap;letter-spacing:-.01em}
+.price small{font-family:inherit;font-weight:700;font-size:13px;color:var(--soft)}
 .card .btn{padding:10px 18px;min-height:44px}
 .crumbs{font-size:14px;color:var(--soft);padding-top:20px}
 .crumbs a{text-decoration:none;color:var(--g);font-weight:700}
 .toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);background:var(--gd);color:#fff;border-radius:999px;padding:10px 12px 10px 20px;display:flex;align-items:center;gap:14px;font-weight:700;z-index:60;transition:transform .3s;max-width:calc(100% - 24px)}
-.toast.on{transform:translate(-50%,0)}
+.toast{visibility:hidden}.toast.on{transform:translate(-50%,0);visibility:visible}
 .toast a{background:var(--y);color:var(--gd);border-radius:999px;padding:6px 14px;text-decoration:none;font-weight:800;white-space:nowrap}
 .empty{text-align:center;padding:60px 16px}
 .empty h2{font-size:34px;color:var(--g);margin-bottom:8px}
@@ -143,7 +147,7 @@ footer{background:linear-gradient(rgba(12,74,26,.92),rgba(12,74,26,.96)),url(img
 .ft{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px;padding-block:48px 24px}
 .ft h3{color:var(--y);font-size:20px;margin-bottom:10px}
 .ft a{display:block;text-decoration:none;padding:3px 0}
-.ft .script{font-size:26px;color:#fff;margin:8px 0}
+.ft .script{font-size:18px;color:#fff;margin:8px 0}
 .fb{border-top:1px solid rgba(255,255,255,.15);padding-block:16px;font-size:13px;opacity:.85;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(max-width:780px){.ft{grid-template-columns:1fr 1fr}}
 </style>
@@ -171,7 +175,7 @@ footer{background:linear-gradient(rgba(12,74,26,.92),rgba(12,74,26,.96)),url(img
 .offer>div{padding:clamp(24px,4vw,48px)}
 .offer h2{font-size:clamp(32px,4.4vw,52px);color:var(--y)}
 .offer p{font-size:18px;max-width:40ch}
-.code{display:inline-block;border:2px dashed var(--y);border-radius:12px;padding:8px 16px;font-family:"Lilita One";font-size:24px;letter-spacing:1px;margin:6px 0 18px}
+.code{display:inline-block;border:2px dashed var(--y);border-radius:12px;padding:8px 16px;font-family:inherit;font-weight:800;font-size:24px;letter-spacing:1px;margin:6px 0 18px}
 .offer .art{background:#ffe6c4;display:flex;align-items:end;justify-content:center;gap:0;padding-bottom:0}
 .offer .art svg,.offer .art img{width:46%;margin:0 -6%;height:auto}
 .offer .art{align-items:center}
@@ -186,7 +190,7 @@ footer{background:linear-gradient(rgba(12,74,26,.92),rgba(12,74,26,.96)),url(img
 .proc .sec-h h2{color:var(--y)}.proc .sec-h p{color:#d9f0d2}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
 .step{background:rgba(255,255,255,.12);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:20px}
-.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--y);color:var(--gd);font-family:"Lilita One";font-size:22px;margin-bottom:10px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--y);color:var(--gd);font-family:inherit;font-weight:800;font-size:22px;margin-bottom:10px}
 .step h3{font-size:21px;margin-bottom:6px}.step p{margin:0;color:#d9f0d2}
 @media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.steps,.why{grid-template-columns:1fr}}
@@ -249,8 +253,8 @@ footer{background:linear-gradient(rgba(12,74,26,.92),rgba(12,74,26,.96)),url(img
 .thumbs button.on{border-color:var(--g)}
 .thumbs svg,.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
 .pi .kind{font-weight:800;color:var(--g);font-size:14px}
-.pi h1{font-size:clamp(36px,5vw,58px);color:var(--r);margin:6px 0}
-.pi .script{font-size:22px;color:var(--gd);margin:0 0 16px}
+.pi h1{font-size:clamp(32px,4vw,46px);color:var(--ink);margin:6px 0}
+.pi .script{font-size:18px;color:var(--soft);margin:0 0 16px}
 .pi .price{font-size:36px}
 .lbl{font-weight:800;margin:18px 0 8px;display:block}
 .sizes{display:flex;gap:10px;flex-wrap:wrap}
@@ -284,11 +288,11 @@ footer{background:linear-gradient(rgba(12,74,26,.92),rgba(12,74,26,.96)),url(img
 .line h3{font-size:20px}.line h3 a{text-decoration:none}
 .line .m{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:6px}
 .line .rm{background:none;border:0;color:var(--r);font-weight:800;text-decoration:underline;padding:8px 0}
-.line .lp{font-family:"Lilita One";font-size:22px;color:var(--r);white-space:nowrap;align-self:start}
+.line .lp{font-weight:800;font-size:19px;color:var(--ink);white-space:nowrap;align-self:start}
 .summary{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:22px;position:sticky;top:96px}
 .summary h2{font-size:24px;color:var(--g);margin-bottom:12px}
 .sr{display:flex;justify-content:space-between;gap:10px;padding:6px 0}
-.sr.t{border-top:2px solid var(--line);margin-top:8px;padding-top:12px;font-family:"Lilita One";font-size:24px}
+.sr.t{border-top:2px solid var(--line);margin-top:8px;padding-top:12px;font-family:inherit;font-weight:800;font-size:24px}
 .sr .ok{color:var(--g);font-weight:800}
 .coupon{display:flex;gap:8px;margin:12px 0}
 .coupon input{min-height:44px}
@@ -302,7 +306,7 @@ footer{background:linear-gradient(rgba(12,74,26,.92),rgba(12,74,26,.96)),url(img
 .mini span{flex:1}
 .box{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:22px;margin-bottom:18px}
 .box h2{font-size:22px;color:var(--g);margin-bottom:14px;display:flex;gap:10px;align-items:center}
-.box h2 b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--g);color:#fff;font-family:Nunito;font-size:15px}
+.box h2 b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--g);color:#fff;font-family:inherit;font-size:15px}
 .fg{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .fg .full{grid-column:1/-1}
 .fg label{display:grid;gap:6px;font-weight:700;font-size:14px}
@@ -320,11 +324,127 @@ footer{background:linear-gradient(rgba(12,74,26,.92),rgba(12,74,26,.96)),url(img
 .done h1{font-size:clamp(34px,5vw,52px);color:var(--g)}
 .done .box{text-align:left;margin-top:24px}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:30px 50px}
-.about h1{font-size:clamp(36px,5vw,58px);color:var(--r);margin-bottom:12px}
+.about h1{font-size:clamp(32px,4.4vw,50px);color:var(--ink);margin-bottom:12px}
 .about .art{background:var(--field);border-radius:28px;aspect-ratio:1/1;display:grid;place-items:center;padding:8%}
 @media(max-width:780px){.about{grid-template-columns:1fr}}
 </style>
 
+<style>
+/* ===== mobile & tablet ===== */
+.ann .sm{display:none}
+.mbar{display:none}
+@media(max-width:900px){
+ .band:nth-of-type(even):not(.proc){background-attachment:scroll}
+ .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+ .subnav{justify-content:space-between}
+ .subnav a{min-height:44px;display:flex;align-items:center;padding:0 14px}
+}
+@media(max-width:700px){
+ body{font-size:15px}
+ .band{padding-block:36px}
+ .sec-h{margin-bottom:16px}
+ .ann{font-size:13px;padding:7px 10px}.ann .lg{display:none}.ann .sm{display:inline}
+ .hdr .wrap{min-height:58px}
+ .logo .mk{width:36px;height:36px}.logo b{font-size:21px}
+ .cartlink{padding:8px 14px}
+ .subnav{gap:4px;padding-bottom:8px}.subnav a{flex:1 1 0;justify-content:center;padding:0 6px;font-size:13px}
+ /* hero */
+ /* product grid: 2 columns */
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .card{padding:8px;border-radius:18px}
+ .tile{border-radius:12px}
+ .tile .tg{font-size:10px;padding:2px 8px;left:6px;top:6px}
+ .card h3{font-size:17px;margin:8px 2px 2px}
+ .card p{font-size:13px;margin:0 2px 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ .prow{flex-wrap:wrap;gap:6px;padding:0 2px 2px}
+ .price{font-size:20px}.price small{font-size:11px}
+ .card .btn{width:100%;min-height:42px;padding:8px}
+ /* categories */
+ .cats{gap:10px}.cat{min-height:150px;padding:14px;border-radius:18px}.cat h3{font-size:19px}
+ /* trust + steps: 2 compact columns */
+ .why,.steps{grid-template-columns:1fr 1fr;gap:10px}
+ .why div{padding:14px 10px;border-radius:16px}.why svg{width:44px;height:44px}.why h3{font-size:16px}.why p{font-size:13px}
+ .step{padding:14px;border-radius:16px}.step::before{width:34px;height:34px;font-size:18px;margin-bottom:8px}.step h3{font-size:17px}.step p{font-size:13px}
+ /* swipe carousels */
+ .recipes,.std,.reviews{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1*clamp(16px,3vw,36px));padding:0 clamp(16px,3vw,36px) 8px;scrollbar-width:none}
+ .recipes::-webkit-scrollbar,.std::-webkit-scrollbar,.reviews::-webkit-scrollbar{display:none}
+ .recipes>*,.std>*,.reviews>*{flex:0 0 82%;scroll-snap-align:start}
+ .rc .ri{height:130px}.rc .ri svg,.rc .ri img{height:115px}
+ .offer h2{font-size:30px}.offer p{font-size:16px}.offer .art{padding:10px 0}
+ .news{border-radius:22px}.news form .btn{width:100%}
+ .faq summary{padding:14px 16px;min-height:48px;align-items:center}
+ /* footer */
+ .ft{grid-template-columns:1fr 1fr;gap:20px;padding-block:36px 16px}
+ .ft>div:first-child,.ft>div:last-child{grid-column:1/-1}
+ .ft a{padding:9px 0}
+ .ft p{overflow-wrap:anywhere}
+ /* shop */
+ .shop{gap:12px;padding-block:12px 40px}
+ .side .f{gap:8px;margin-inline:calc(-1*clamp(16px,3vw,36px));padding:0 clamp(16px,3vw,36px) 4px}
+ .side .f button{gap:8px;background:var(--field);border-radius:999px;padding:8px 14px}
+ .bar .ctl{display:grid;grid-template-columns:1fr auto;width:100%}
+ .bar input{width:100%}
+ /* product page */
+ .pd{gap:18px;padding-block:12px 24px}
+ .gal .main{border-radius:18px}
+ .thumbs{gap:8px}.thumbs button{flex:1 1 0;width:auto;height:auto;aspect-ratio:1/1;max-width:84px}
+ .pi h1{font-size:34px}.pi .price{font-size:30px}
+ .sizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .buy{display:grid;grid-template-columns:1fr 1fr}
+ .pin input{max-width:none}
+ .info{gap:12px}.info section{padding:16px;border-radius:18px}
+ .crumbs{padding-top:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .crumbs a{display:inline-block;padding:8px 0}
+ /* cart + checkout */
+ .co-wrap{gap:16px;padding-block:12px 32px}
+ .line{gap:12px;padding:10px;border-radius:16px}
+ .coupon{flex-wrap:wrap}.coupon input{flex:1 1 100%}.summary .coupon .btn{width:100%}
+ .box{padding:16px;border-radius:18px}
+ .opt{flex-wrap:wrap;padding:12px}.opt>span:not(.r){flex:1 1 0}.opt .r{margin-left:32px;width:100%}
+ .summary{padding:16px;border-radius:18px}
+ /* sticky bottom bar */
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--card);border-top:2px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));align-items:center;gap:12px;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+ .mbar div{flex:1;display:grid;line-height:1.2}
+ .mbar small{color:var(--soft);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .mbar b{font-weight:800;font-size:20px;color:var(--ink)}
+ .mbar .btn{flex:none;padding:10px 22px}
+ main:has(.mbar){padding-bottom:76px}
+ body:has(.mbar) .toast{bottom:86px}
+ .toast{font-size:14px;padding:8px 8px 8px 16px}
+}
+@media(max-width:900px){
+ .hpanel{grid-template-columns:1fr;min-height:0;gap:20px}
+ .hshow{min-height:0}
+ .hart{min-height:0;height:340px}
+}
+@media(max-width:700px){
+ .hero{padding-top:12px}
+ .hero .wrap{padding-inline:12px}
+ .hpanel{border-radius:22px;padding:24px 18px 18px;gap:14px}
+ .eyebrow{font-size:12px}
+ .htxt h1{font-size:32px;margin:14px 0 10px}
+ .htxt>p{font-size:15px;margin-bottom:18px}
+ .hcta{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .hcta .btn{padding:10px;font-size:14px;white-space:normal;text-align:center;line-height:1.25}
+ .htrust{gap:6px 14px;font-size:12.5px;margin-top:16px;padding-top:14px}
+ .hart{height:270px}
+ .layer .bw{left:4%;width:74%;height:74%;bottom:16%}
+ .layer.solo .bw{left:10%;width:80%;height:82%;bottom:14%}
+ .layer .fr{width:46%;height:52%}
+ .hcard{left:50%;transform:translateX(-50%);bottom:0;width:max-content}
+ .hcard{padding:9px 12px;gap:12px}.hcard b{font-size:14px}.hcard small{font-size:12px}
+ .hpick{flex-wrap:nowrap;justify-content:space-between;gap:4px}
+ .hpick button{width:auto;height:auto;flex:1 1 0;aspect-ratio:1/1;max-width:44px;padding:3px}
+}
+@media(min-width:701px) and (max-width:900px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:380px){
+ .card h3{font-size:16px}
+ .price{font-size:18px}
+ .buy{grid-template-columns:1fr}
+}
+</style>
 <script>
 {
 /* ======== data ======== */
@@ -408,15 +528,21 @@ let heroTimer=null,heroI=0;
 function home(){
  const best=[...P].sort((a,b)=>a.pop-b.pop).slice(0,4);
  app.innerHTML=`
- <section class="hero" id="hero">
-  <div class="wrap">
-   <div class="htxt"><div class="t" id="ht"></div>
-    <div class="hctl"><button class="ar" id="hprev" aria-label="Previous product">‹</button><div class="hdots" id="hdots">${P.map((p,i)=>`<button aria-label="Show ${p.name} Powder" data-i="${i}"></button>`).join('')}</div><button class="ar" id="hnext" aria-label="Next product">›</button></div>
+ <section class="hero"><div class="wrap">
+  <div class="hpanel" id="hero">
+   <div class="htxt">
+    <span class="eyebrow"><i><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></i>100% natural, nothing added</span>
+    <h1>Pure powders from real fruits and vegetables</h1>
+    <p>Eight sun-dried powders for juices, cooking and everyday nutrition. Just the ingredient, finely ground and packed fresh.</p>
+    <div class="hcta"><a class="btn" href="#shop">Shop all powders</a><a class="btn o" href="#shop">See bestsellers</a></div>
+    <div class="htrust"><span>✓ Free delivery over ₹499</span><span>✓ Cash on delivery</span><span>✓ Resealable pouches</span></div>
    </div>
-   <div class="hart" id="hart"></div>
+   <div class="hshow">
+    <div class="hart" id="hart"><a class="hcard" id="hcard" href="#shop"></a></div>
+    <div class="hpick" id="hpick" role="tablist" aria-label="Choose a product to preview">${P.map((p,i)=>`<button role="tab" aria-label="${p.name} Powder" data-i="${i}">${PHOTOS?`<img src="img/bowl-${p.id}-cutout.png" alt="">`:bowlSvg(p)}</button>`).join('')}</div>
+   </div>
   </div>
-  <svg class="wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20C240 0 480 40 720 20S1200 0 1440 20V40H0z" fill="var(--bg)"/></svg>
- </section>
+ </div></section>
 
  <section class="band"><div class="wrap">
   <div class="sec-h"><div><h2>Shop by category</h2><p>Fruit, vegetable, leaf and blended powders for drinks and cooking.</p></div></div>
@@ -473,11 +599,11 @@ function home(){
  </div></section>
 
  <section class="band" style="padding-top:0"><div class="wrap">
-  <div class="sec-h"><div><h2>Loved by home kitchens</h2><p>Real feedback from customers using Victory powders every day.</p></div></div>
+  <div class="sec-h"><div><h2>Loved by home kitchens</h2><p>What customers say about Victory powders.</p><p class="sample">Sample reviews for this demo: replace with real customer reviews before launch.</p></div></div>
   <div class="reviews">
-   <article class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>"The ABC Juice Powder saves me so much morning prep. Just one spoon in cold water and it tastes fresh and earthy."</p><div class="who"><span><b>Ananya R.</b> · Bengaluru</span><span>Verified buyer</span></div></article>
-   <article class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>"Bright green Moringa with no bitter aftertaste. I mix a teaspoon into dal and chapati dough for the whole family."</p><div class="who"><span><b>Karthik M.</b> · Chennai</span><span>Verified buyer</span></div></article>
-   <article class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>"Onion and Ginger powders are a lifesaver on busy weekdays. Aroma is super strong and the pouch seals tightly."</p><div class="who"><span><b>Priya S.</b> · Pune</span><span>Verified buyer</span></div></article>
+   <article class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>"The ABC Juice Powder saves me so much morning prep. Just one spoon in cold water and it tastes fresh and earthy."</p><div class="who"><span><b>Ananya R.</b> · Bengaluru</span><span>Sample review</span></div></article>
+   <article class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>"Bright green Moringa with no bitter aftertaste. I mix a teaspoon into dal and chapati dough for the whole family."</p><div class="who"><span><b>Karthik M.</b> · Chennai</span><span>Sample review</span></div></article>
+   <article class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>"Onion and Ginger powders are a lifesaver on busy weekdays. Aroma is super strong and the pouch seals tightly."</p><div class="who"><span><b>Priya S.</b> · Pune</span><span>Sample review</span></div></article>
   </div>
  </div></section>
 
@@ -502,22 +628,20 @@ function home(){
   m.className='msg s';m.textContent='Subscribed. Watch out for our first recipe.';e.target.reset()};
 }
 function startHero(){
- const hero=document.getElementById('hero'),ht=document.getElementById('ht'),hart=document.getElementById('hart'),dots=document.getElementById('hdots');
+ const hero=document.getElementById('hero'),hart=document.getElementById('hart'),card=document.getElementById('hcard'),pick=document.getElementById('hpick');
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
  function go(i){
   heroI=(i+P.length)%P.length;const p=P[heroI];
-  hero.style.background=p.bg;
-  ht.style.opacity=0;
-  setTimeout(()=>{ht.innerHTML=`<span class="chip">100% Natural</span><h1>${p.name}<span>Powder</span></h1><p class="script">${p.tag}</p>
-   <div class="hcta"><button class="btn" data-add="${p.id}">Add to cart · ${rs(p.price)}</button><a class="btn g" href="#p-${p.id}">View product</a></div>`;ht.style.opacity=1},reduce?0:200);
+  hero.style.backgroundColor=p.bg;
+  card.style.opacity=0;
+  setTimeout(()=>{card.href='#p-'+p.id;card.innerHTML=`<span><b>${p.name} Powder</b><small>From ${rs(p.price)} · 100 g</small></span><span class="go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>`;card.setAttribute('aria-label','View '+p.name+' Powder');card.style.opacity=1},reduce?0:250);
   hart.querySelectorAll('.layer').forEach(l=>{l.classList.remove('in');l.classList.add('out');setTimeout(()=>l.remove(),450)});
-  hart.insertAdjacentHTML('beforeend',`<div class="layer in${hasFruit(p)?'':' solo'}">${hasFruit(p)?`<div class="fr">${fruit(p)}</div>`:''}<div class="bw">${PHOTOS?`<img src="img/bowl-${p.id}-cutout.png" alt="" style="width:100%;height:100%;object-fit:contain">`:bowlSvg(p)}</div></div>`);
-  [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===heroI));
+  card.insertAdjacentHTML('beforebegin',`<div class="layer in${hasFruit(p)?'':' solo'}">${hasFruit(p)?`<div class="fr">${fruit(p)}</div>`:''}<div class="bw">${PHOTOS?`<img src="img/bowl-${p.id}-cutout.png" alt="${p.name} powder in a wooden bowl">`:bowlSvg(p)}</div></div>`);
+  [...pick.children].forEach((d,k)=>{d.classList.toggle('on',k===heroI);d.setAttribute('aria-selected',k===heroI)});
  }
- const auto=()=>{clearInterval(heroTimer);if(!reduce)heroTimer=setInterval(()=>go(heroI+1),4500)};
- document.getElementById('hprev').onclick=()=>{go(heroI-1);auto()};
- document.getElementById('hnext').onclick=()=>{go(heroI+1);auto()};
- dots.onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);auto()}};
+ const auto=()=>{clearInterval(heroTimer);if(!reduce)heroTimer=setInterval(()=>go(heroI+1),5000)};
+ pick.onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);auto()}};
+ pick.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){go(heroI+(e.key==='ArrowRight'?1:-1));pick.children[heroI].focus();auto()}};
  hero.onmouseenter=()=>clearInterval(heroTimer);hero.onmouseleave=auto;
  hero.addEventListener('focusin',()=>clearInterval(heroTimer));
  if(PHOTOS)P.forEach(p=>{new Image().src=`img/bowl-${p.id}-cutout.png`;if(FRUITPH.has(p.id))new Image().src=`img/fruit-${p.id}.png`});
@@ -562,7 +686,7 @@ function product(id){
    <div class="price" id="pp"></div><small class="muted">Inclusive of all taxes</small>
    <span class="lbl">Pack size</span><div class="sizes" id="psz">${SIZES.map((z,i)=>`<button data-s="${i}">${z.g} g<small>${rs(p.price*z.m)}</small></button>`).join('')}</div>
    <span class="lbl">Quantity</span><div class="qty"><button id="qm" aria-label="Decrease quantity">−</button><span id="qv">1</span><button id="qp" aria-label="Increase quantity">+</button></div>
-   <div class="buy"><button class="btn" id="padd">Add to cart</button><button class="btn g" id="pbuy">Buy now</button></div>
+   <div class="buy"><button class="btn o" id="padd">Add to cart</button><button class="btn" id="pbuy">Buy now</button></div>
    <span class="lbl">Check delivery</span><form class="pin" id="pinf"><input id="pin" inputmode="numeric" maxlength="6" placeholder="Enter PIN code" aria-label="PIN code"><button class="btn o">Check</button></form><p id="pinm" class="msg"></p>
    <div class="badges"><span>No added chemicals</span><span>Cash on delivery</span><span>Resealable pouch</span></div>
   </div></div>
@@ -572,12 +696,13 @@ function product(id){
   <section><h2>Ingredients</h2><p>${p.ing}. No added colour, flavour or preservatives.</p></section>
   <section><h2>Storage</h2><p>Keep the pouch sealed in a cool, dry place away from sunlight. Use a dry spoon.</p></section>
  </div>
- <section class="band"><div class="sec-h"><div><h2>You may also like</h2></div></div><div class="grid">${rel.map(card).join('')}</div></section></div>`;
+ <section class="band"><div class="sec-h"><div><h2>You may also like</h2></div></div><div class="grid">${rel.map(card).join('')}</div></section></div>
+ <div class="mbar"><div><small id="mbs"></small><b id="mbp"></b></div><button class="btn" id="madd">Add to cart</button></div>`;
  const pp=document.getElementById('pp'),psz=document.getElementById('psz');
- const upd=()=>{pp.textContent=rs(p.price*SIZES[s].m*q);[...psz.children].forEach((b,i)=>b.classList.toggle('on',i===s));document.getElementById('qv').textContent=q};
+ const upd=()=>{pp.textContent=rs(p.price*SIZES[s].m*q);document.getElementById('mbp').textContent=rs(p.price*SIZES[s].m*q);document.getElementById('mbs').textContent=`${p.name} · ${SIZES[s].g} g × ${q}`;[...psz.children].forEach((b,i)=>b.classList.toggle('on',i===s));document.getElementById('qv').textContent=q};
  psz.onclick=e=>{const b=e.target.closest('button');if(b){s=+b.dataset.s;upd()}};
  document.getElementById('qm').onclick=()=>{q=Math.max(1,q-1);upd()};document.getElementById('qp').onclick=()=>{q=Math.min(20,q+1);upd()};
- document.getElementById('padd').onclick=()=>add(p.id,s,q);
+ document.getElementById('padd').onclick=()=>add(p.id,s,q);document.getElementById('madd').onclick=()=>add(p.id,s,q);
  document.getElementById('pbuy').onclick=()=>{add(p.id,s,q,true);location.hash='checkout'};
  document.getElementById('gth').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.getElementById('gmain').innerHTML=views[b.dataset.i].h;[...b.parentNode.children].forEach(x=>x.classList.toggle('on',x===b))};
  document.getElementById('gth').children[0].classList.add('on');
@@ -603,7 +728,8 @@ function cartPage(){
    ${t.sub-t.disc<499?`<p class="msg s">Add ${rs(499-(t.sub-t.disc))} more for free delivery.</p>`:''}
    <form class="coupon" id="cpf"><input id="cpi" placeholder="Coupon code" aria-label="Coupon code" value="${esc(coupon)}"><button class="btn o">${coupon?'Update':'Apply'}</button></form><p class="msg" id="cpm"></p>
    <div class="sr t"><span>Total</span><span>${rs(t.tot)}</span></div>
-   <a class="btn" href="#checkout">Proceed to checkout</a></aside></div></div>`;
+   <a class="btn" href="#checkout">Proceed to checkout</a></aside></div></div>
+ <div class="mbar"><div><small>${cart.reduce((a,c)=>a+c.q,0)} item${cart.reduce((a,c)=>a+c.q,0)>1?'s':''} · total</small><b>${rs(t.tot)}</b></div><a class="btn" href="#checkout">Checkout</a></div>`;
  app.querySelector('.co-wrap').onclick=e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.inc){cart[b.dataset.inc].q++}else if(b.dataset.dec){const c=cart[b.dataset.dec];if(--c.q<1)cart.splice(b.dataset.dec,1)}else if(b.dataset.rm){cart.splice(b.dataset.rm,1)}else return;
   save();syncCount();cartPage()};
@@ -636,7 +762,8 @@ function checkout(){
    <label class="opt"><input type="radio" name="pay" value="Cash on delivery"><span><b>Cash on delivery</b><small>Pay when your order arrives</small></span></label>
    <p class="secure"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Demo checkout: no payment is taken. The live site will open the payment gateway here.</p></div>
  </div>
- <aside class="summary" id="cosum"></aside></form></div>`;
+ <aside class="summary" id="cosum"></aside></form></div>
+ <div class="mbar"><div><small>To pay</small><b id="mpay"></b></div><button class="btn" type="submit" form="cof" id="mpaybtn"></button></div>`;
  const f=document.getElementById('cof'),sum=document.getElementById('cosum');
  const drawSum=()=>{const exp=f.ship.value==='exp',t=totals(exp);
   sum.innerHTML=`<h2>Your order</h2>${cart.map(c=>{const p=byId(c.id);return`<div class="mini"><span class="im">${tile(p)}</span><span>${p.name} Powder<br><small class="muted">${SIZES[c.s].g} g × ${c.q}</small></span><b>${rs(unit(c)*c.q)}</b></div>`}).join('')}
@@ -645,7 +772,8 @@ function checkout(){
    <div class="sr"><span>Delivery</span><span>${t.ship?rs(t.ship):'<span class="ok">Free</span>'}</span></div>
    <div class="sr t"><span>To pay</span><span>${rs(t.tot)}</span></div>
    <button class="btn" type="submit">${f.pay.value==='Cash on delivery'?'Place order':'Pay '+rs(t.tot)}</button>
-   <p class="msg e" id="coerr" role="alert"></p>`};
+   <p class="msg e" id="coerr" role="alert"></p>`;
+  document.getElementById('mpay').textContent=rs(t.tot);document.getElementById('mpaybtn').textContent=f.pay.value==='Cash on delivery'?'Place order':'Pay now'};
  f.addEventListener('change',e=>{if(e.target.name==='ship'||e.target.name==='pay')drawSum()});
  drawSum();
  const rules={name:v=>v.trim().length>1||'Enter your full name.',mobile:v=>/^(\+?91)?[6-9]\d{9}$/.test(v.replace(/[\s-]/g,''))||'Enter a 10-digit mobile number.',
